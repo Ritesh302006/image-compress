@@ -1,0 +1,4 @@
+# Google AdSense ads.txt configuration
+# Keep disabled until your site is approved by Google AdSense.
+# After approval, replace the comment below with the exact entry provided in your AdSense dashboard:
+# google.com, pub-XXXXXXXXXXXXXXXX, DIRECT, f08c47fec0942fa0

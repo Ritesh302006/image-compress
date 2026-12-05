@@ -1,0 +1,56 @@
+import {
+  ArrowLeftRight,
+  CalendarDays,
+  CaseSensitive,
+  Crop,
+  FileCheck2,
+  FileImage,
+  FileOutput,
+  FileText,
+  Gauge,
+  Hash,
+  ImagePlus,
+  Images,
+  KeyRound,
+  Layers,
+  Minimize2,
+  Percent,
+  QrCode,
+  RefreshCw,
+  RotateCw,
+  Scaling,
+  Scissors,
+  Undo2,
+  Zap,
+} from 'lucide-react';
+
+const ICON_MAP = {
+  ArrowLeftRight,
+  CalendarDays,
+  CaseSensitive,
+  Crop,
+  FileCheck2,
+  FileImage,
+  FileOutput,
+  FileText,
+  Gauge,
+  Hash,
+  ImagePlus,
+  Images,
+  KeyRound,
+  Layers,
+  Minimize2,
+  Percent,
+  QrCode,
+  RefreshCw,
+  RotateCw,
+  Scaling,
+  Scissors,
+  Undo2,
+  Zap,
+} as const;
+
+export function ToolIcon({ name, className = 'h-5 w-5' }: { name: string; className?: string }) {
+  const Component = ICON_MAP[name as keyof typeof ICON_MAP] || FileText;
+  return <Component className={className} aria-hidden="true" />;
+}

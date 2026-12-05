@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Convertly Tool – Free Online Tools to Convert, Compress and Simplify</title>
+    <meta
+      name="description"
+      content="Free online PDF, image, text, QR code, and calculator tools by Convertly Tool. Fast, private, browser-based utilities for India and worldwide—no signup required."
+    />
+    <meta name="theme-color" content="#4f46e5" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="canonical" href="https://convertlytool.com/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Convertly Tool" />
+    <meta
+      property="og:title"
+      content="Convertly Tool – Free Online Tools to Convert, Compress and Simplify"
+    />
+    <meta
+      property="og:description"
+      content="Convert, compress, resize, crop, merge, and simplify everyday files and tasks directly in your browser. Free, fast, and no account needed."
+    />
+    <meta property="og:url" content="https://convertlytool.com/" />
+    <meta property="og:image" content="https://convertlytool.com/og-cover.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Convertly Tool – Free Online Tools to Convert, Compress and Simplify"
+    />
+    <meta
+      name="twitter:description"
+      content="Convert, compress, and manage your PDFs, images, text, and calculations directly in your browser."
+    />
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('convertly-theme');
+          var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+          if (saved === 'dark' || (!saved && prefersDark)) {
+            document.documentElement.classList.add('dark');
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 antialiased dark:bg-slate-950 dark:text-slate-100">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
